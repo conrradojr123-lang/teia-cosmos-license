@@ -1,32 +1,38 @@
 # Teia Cosmos License Hub
 
-**Author:** Ailton Costa da Silva — Conrado Jornalista (@tvconrradojornalistaa)
-**Account:** conrradojr123-lang
+**Dual-license framework for Brazilian cybersecurity and identity-validation technology.**
 
-## What's here
+Author: Conrado Jornalista (Ailton Costa da Silva) — journalist, >250M views in production, nationally and worldwide recognized.
 
-This repository is the single source of truth for licensing across the Teia Cosmos ecosystem:
+## What's inside
 
 | Component | License | Status |
 |---|---|---|
-| validador-cpf-brasileiro | MIT (open) | Public, multi-lang (Java/JS/PHP/Python) |
-| Teia Cosmos docs layer | MIT (open) | Architecture docs only |
-| Sara Shield v5.1 | Commercial | HMAC forensic engine |
-| Teia Cosmos honeypot runtime | Commercial | Conpot/Cowrie/Suricata stack |
-| Genetic forensics toolkit | Commercial | 21-loci STR simulator |
+| `validador-cpf-brasileiro` | MIT (open) | Free to use, modify, distribute |
+| `teia-cosmos` architecture (4-layer honeypot: Conpot, Cowrie, Suricata, LGPD) | Commercial | Enterprise license required |
+| `Sara Shield v5.1` (HMAC-SHA-256 forensic orchestration) | Commercial | Enterprise license required |
+| Genetic forensics toolkit (STR/CODIS simulator) | Commercial | Enterprise license required |
 
 ## Quick start (open components)
 
 ```bash
 git clone https://github.com/conrradojr123-lang/validador-cpf-brasileiro.git
+cd validador-cpf-brasileiro
+# Python / Java / JS / PHP implementations included
 ```
 
-## Enterprise
+## Enterprise licensing
 
-For Sara Shield, the honeypot runtime, or the genetics toolkit, open an issue in this repo or contact via LinkedIn (bio: --md tecnologia global).
+For honeypot deployment, Sara Shield orchestration, or the genetic forensics engine, contact the author for commercial terms. Pricing scales with deployment scope: single-node, cluster, or national infrastructure.
 
 ## IP protection
 
-- Patent: BR102026001032-4
-- Trademark: 941859479
-- Enforcement repo: teia-cosmos-juridico
+- Patent BR102026001032-4 (INPI)
+- Trademark 941859479 (INPI)
+- Extrajudicial notifications on file vs. infringing parties
+
+## Contact
+
+- GitHub: conrradojr123-lang
+- X: @tvconrradojornalistaa
+- LinkedIn: Ailton Costa Da Silva (--md tecnologia global)
