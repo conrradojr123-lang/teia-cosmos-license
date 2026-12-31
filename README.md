@@ -36,3 +36,9 @@ For honeypot deployment, Sara Shield orchestration, or the genetic forensics eng
 - GitHub: conrradojr123-lang
 - X: @tvconrradojornalistaa
 - LinkedIn: Ailton Costa Da Silva (--md tecnologia global)
+
+---
+
+## Ecosystem map
+
+Full map of all nine repositories: [MAPA.md](MAPA.md) — central hub at [brasil-soberano](https://github.com/conrradojr123-lang/brasil-soberano/blob/main/MAPA.md).
